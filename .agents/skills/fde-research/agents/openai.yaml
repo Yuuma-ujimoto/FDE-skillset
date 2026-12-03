@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE ヒアリング後の調査支援"
+  short_description: "ヒアリング後の未確認事項を調べ、根拠と次の確認事項を整理します"
+  default_prompt: "$fde-research でこのヒアリング後の未解決事項を調査し、根拠と追加確認事項をまとめてください。"

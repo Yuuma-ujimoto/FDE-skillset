@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE プロトタイプ設計"
+  short_description: "業務課題から検証仮説、試すシナリオ、作る範囲、判断基準を設計します"
+  default_prompt: "$fde-prototype-design で案件の課題と未解決事項をもとに、プロトタイプの検証計画を作ってください。"

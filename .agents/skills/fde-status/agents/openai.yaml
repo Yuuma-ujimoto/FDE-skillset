@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 案件ステータス確認"
+  short_description: "案件の現在地とブロッカーを確認し、次に進める作業を整理します"
+  default_prompt: "$fde-status でこの案件の現在地、ブロッカー、次に進められる作業を確認してください。"

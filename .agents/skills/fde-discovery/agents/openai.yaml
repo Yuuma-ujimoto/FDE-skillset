@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE Discovery"
+  short_description: "顧客課題と成果を発見し、確認事項と解決策の検討準備を整理します"
+  default_prompt: "$fde-discovery で顧客の要望から課題、成果、次の確認事項を分析してください。"

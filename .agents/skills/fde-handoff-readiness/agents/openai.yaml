@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE プロトタイプの受け皿整理"
+  short_description: "試作後の責任の受け皿と継続・移管・終了に向けた未決事項を整理します"
+  default_prompt: "$fde-handoff-readiness で試作後の責任の受け皿と未確認事項を整理してください。"

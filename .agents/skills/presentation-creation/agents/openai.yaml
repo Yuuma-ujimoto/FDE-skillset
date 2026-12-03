@@ -1,0 +1,4 @@
+interface:
+  display_name: "プレゼンテーション作成"
+  short_description: "聞き手と目的に合わせた、自然な発表台本と伝わるスライドを作成します"
+  default_prompt: "$presentation-creation で、対象者と目的に沿った発表台本とスライドを作成してください。"

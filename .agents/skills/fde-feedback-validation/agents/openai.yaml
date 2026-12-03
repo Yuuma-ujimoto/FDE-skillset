@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 顧客フィードバック検証"
+  short_description: "試用や研修のフィードバックを仮説と照合し、根拠のある次の判断につなげます"
+  default_prompt: "$fde-feedback-validation で試用メモを検証計画と照合し、仮説ごとの結果と次の行動をまとめてください。"
